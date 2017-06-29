@@ -22,27 +22,27 @@ GitHub Help Directions (for linux terminal): https://github.com/Cyric263/note_bo
 3. saved as index.html
 ============================================================================================================
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sidecar Basic Example</title>
+<!DOCTYPE html>+
+<html lang="en">+
+<head>+
+<meta charset="UTF-8">+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">+
+<title>Sidecar Basic Example</title>+
++
+<link href="../common.css" rel="stylesheet">+
+</head>+
+<body>+
++
+<script>+
+  ((window.gitter = {}).chat = {}).options = {+
+	      room: 'the-spaceship/Lobby'+
+		        };+
+</script>+
+<script src="https://sidecar.gitter.im/dist/sidecar.v1.js" async defer></script>+
++
 
-<link href="../common.css" rel="stylesheet">
-</head>
-<body>
-
-<script>
-  ((window.gitter = {}).chat = {}).options = {
-	      room: 'the-spaceship/Lobby'
-		        };
-</script>
-<script src="https://sidecar.gitter.im/dist/sidecar.v1.js" async defer></script>
-
-
-</body>
-</html>
+</body>+
+</html>+
 
 
  
