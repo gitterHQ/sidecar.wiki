@@ -1,6 +1,6 @@
 Welcome to the sidecar wiki!
 
-It is very easy to create a Gitter.im sidecar chatroom you.  Here is an additional example for review:
+It is very easy to create a Gitter.im sidecar chatroom.  Here is an example for review:
 
 Step 1:
 
