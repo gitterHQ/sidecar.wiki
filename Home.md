@@ -22,7 +22,7 @@ GitHub Help Directions (for linux terminal): https://github.com/Cyric263/note_bo
 3. saved as index.html
 ============================================================================================================
 
-----
+```html
 
 <!DOCTYPE html>
 <html lang="en">
@@ -46,6 +46,7 @@ GitHub Help Directions (for linux terminal): https://github.com/Cyric263/note_bo
 </body>
 </html>
 
-----
+```
+
 
  
